@@ -71,7 +71,7 @@ To assess whether a specific asking price (for example, S$750,000 for a 4-room f
 
 1. Open on [Power BI Desktop](https://www.microsoft.com/power-bi/desktop) (Windows).
 2. Download [`HDB_Resale_Price_Analysis.pbix`](HDB_Resale_Price_Analysis.pbix) from this repo.
-3. Open it in Power BI Desktop and use the slicers on the right to filter.
+3. Use the slicers on the right to filter.
 
 Alternatively, the screenshots above show the full dashboard.
 
