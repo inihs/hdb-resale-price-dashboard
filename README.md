@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard that helps property agents give evidence-based pricing advice on Singapore HDB resale flats, using about 181,000 resale transactions from 2017 to H1 2024.
 
-Built as part of my Analytics for Decision-Making module.
+Built as part of my Analytics for Decision-Making (ANL203) module.
 
 ![HDB Resale Price Analysis dashboard](images/dashboard.png)
 
